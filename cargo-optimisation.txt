@@ -1,0 +1,110 @@
+WHAT IS THIS DEMO?
+------------------
+This is an interactive demonstration of how Agentic AI can transform LCL 
+(Less-than-Container Load) operations for freight forwarders and NVOCCs. 
+It showcases a 3-agent AI system that automates container stuffing decisions 
+to maximize utilization and minimize costs.
+
+
+THE PROBLEM WE SOLVE
+--------------------
+Current Pain Points for Clients:
+• Low container utilization (80% vs industry benchmark 85%)
+• Revenue leakage of ~1.5 CBM per container
+• Manual consolidation planning with no optimization
+• No predictive visibility on incoming cargo
+• Warehouse holding costs without cost-benefit analysis
+• Decisions made on gut feeling, not data
+
+Our Solution: 3 AI Agents working together to automate decisions
+
+
+THE 3 AGENTS EXPLAINED
+----------------------
+
+1. BOOKING FORECAST AGENT 
+   -----------------------
+   What it does: Predicts how much cargo will come in for upcoming sailings
+   
+   How it works:
+   • Analyzes real-time booking data from TMS
+   • Studies historical cargo patterns by trade lane
+   • Identifies seasonal trends and shipper behavior
+   • Calculates confidence levels for predictions
+   
+   Output: "We expect 28.5 CBM for the next sailing with 85% confidence"
+
+
+2. CONSOLIDATION OPTIMIZER AGENT
+   -----------------------------
+   What it does: Figures out the best way to stuff cargo into containers
+   
+   How it works:
+   • Runs 3D bin packing algorithms
+   • Checks cargo compatibility (hazmat, temperature, value)
+   • Optimizes weight distribution
+   • Identifies if container is "weight-out" or "cube-out"
+   
+
+3. COST TRADE-OFF AGENT 
+   ---------------------
+   What it does: Decides whether to SHIP NOW or HOLD for more cargo
+   
+   How it works:
+   • Calculates warehouse holding cost per day
+   • Models utilization gain vs waiting cost
+   • Considers SLA compliance and sailing frequency
+   • Runs NPV (Net Present Value) analysis
+   
+
+DECISION LOGIC 
+--------------
+
+
+• Utilization > 83% AND cutoff < 24 hours
+• Holding cost exceeds potential utilization gain
+• Utilization > 82% AND next sailing > 3 days
+• Expected additional cargo will push utilization above target
+• Utilization < 75% with uncertain forecast
+• High-value or strategic cargo involved
+
+
+
+ RUN THE DEMO
+--------------
+1. Open the demo in a web browser (index.html)
+2. Click "Select CSV File" and upload sample data
+   - Use "sample_v2.csv" for best results (95% utilization, SHIP NOW)
+   - Use "sample_v1.csv" for standard scenario
+3. Click "Run Agentic Analysis"
+4. Watch each agent process step-by-step
+5. View the final recommendation with cost breakdown
+
+
+"Our Agentic AI system uses 3 specialized agents that work together - 
+one predicts incoming cargo, one optimizes stuffing, and one makes the 
+ship/hold decision. This can improve your utilization by 5% while reducing 
+manual effort and warehouse costs."
+
+
+
+SAMPLE DATA FILES INCLUDED
+--------------------------
+1. sample_v2.csv - High utilization (95%), results in SHIP NOW
+   • 10 bookings, 28.5 CBM total
+   • All compatible cargo, no hazmat
+   • Best for impressive demo results
+
+2. sample_v1.csv - Standard scenario (varies based on data)
+   • 10 bookings with mixed cargo types
+   • Includes some hazmat and temperature-sensitive items
+
+
+CUSTOMIZATION OPTIONS
+---------------------
+The demo can be customized for specific clients:
+• Add their company logo
+• Use their actual trade lanes
+• Adjust decision thresholds
+• Include their specific cargo types
+• Integrate with their TMS data format

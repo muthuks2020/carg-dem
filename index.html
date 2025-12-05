@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Container Utilization Optimization - Agentic AI</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Animation Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles-confetti@2.12.0/tsparticles.confetti.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/countup.js/2.8.0/countUp.umd.min.js"></script>
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="grid-overlay"></div>
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+        </div>
+    </div>
+
+    <!-- Data Flow Lines -->
+    <svg class="data-flow-svg" id="dataFlowSvg">
+        <defs>
+            <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" style="stop-color:#146eb4;stop-opacity:0" />
+                <stop offset="50%" style="stop-color:#4daae8;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#146eb4;stop-opacity:0" />
+            </linearGradient>
+        </defs>
+    </svg>
+
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-left">
+                <div class="metric-badge">
+                    <span class="metric-label">TARGET UTILIZATION</span>
+                    <div class="metric-value-container">
+                        <span class="metric-from">80%</span>
+                        <span class="metric-arrow">→</span>
+                        <span class="metric-to">85%</span>
+                    </div>
+                </div>
+                <div class="title-section">
+                    <h1 class="glitch-text" data-text="Container Utilization Optimization">Container Utilization Optimization</h1>
+                    <p class="subtitle">
+                        <span class="typing-text"></span>
+                        <span class="cursor">|</span>
+                    </p>
+                </div>
+            </div>
+            <div class="header-right">
+                <div class="live-indicator">
+                    <span class="live-dot"></span>
+                    <span>LIVE</span>
+                </div>
+                <img src="shellkode.png" alt="Shellkode Logo" class="logo">
+                
+
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Upload Section -->
+            <section class="upload-section">
+                <div class="upload-card" id="uploadCard">
+                    <div class="upload-glow"></div>
+                    <div class="upload-content">
+                        <div class="upload-icon-wrapper">
+                            <div class="upload-icon-ring"></div>
+                            <div class="upload-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                    <polyline points="17 8 12 3 7 8"/>
+                                    <line x1="12" y1="3" x2="12" y2="15"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <h3>Upload Cargo Data</h3>
+                        <p>Drag & drop CSV file or click to browse</p>
+                        <input type="file" id="fileInput" accept=".csv" hidden>
+                        <button class="upload-btn" onclick="document.getElementById('fileInput').click()">
+                            <span class="btn-shine"></span>
+                            <span class="btn-text">Select CSV File</span>
+                        </button>
+                        <div class="file-info" id="fileInfo"></div>
+                    </div>
+                </div>
+
+                <div class="data-preview-card" id="dataPreview">
+                    <div class="card-header">
+                        <h4><span class="icon">📊</span> Data Preview</h4>
+                        <span class="record-count" id="recordCount">0 records</span>
+                    </div>
+                    <div class="preview-table-wrapper">
+                        <table id="previewTable"></table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pipeline Flow Indicator -->
+            <div class="pipeline-indicator">
+                <div class="pipeline-step" data-step="1">
+                    <div class="step-icon">📈</div>
+                    <span>PREDICT</span>
+                </div>
+                <div class="pipeline-connector">
+                    <div class="connector-line"></div>
+                    <div class="connector-particle"></div>
+                </div>
+                <div class="pipeline-step" data-step="2">
+                    <div class="step-icon">📦</div>
+                    <span>OPTIMIZE</span>
+                </div>
+                <div class="pipeline-connector">
+                    <div class="connector-line"></div>
+                    <div class="connector-particle"></div>
+                </div>
+                <div class="pipeline-step" data-step="3">
+                    <div class="step-icon">⚖️</div>
+                    <span>DECIDE</span>
+                </div>
+                <div class="pipeline-connector">
+                    <div class="connector-line"></div>
+                    <div class="connector-particle"></div>
+                </div>
+                <div class="pipeline-step" data-step="4">
+                    <div class="step-icon">✅</div>
+                    <span>RESULT</span>
+                </div>
+            </div>
+
+            <!-- Agents Section -->
+            <section class="agents-section">
+                <!-- Forecast Agent -->
+                <div class="agent-card" id="forecastAgent" data-agent="forecast">
+                    <div class="agent-glow"></div>
+                    <div class="agent-header">
+                        <div class="agent-icon-wrapper">
+                            <div class="agent-icon forecast">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                                </svg>
+                            </div>
+                            <div class="icon-pulse"></div>
+                        </div>
+                        <div class="agent-info">
+                            <h3>Booking Forecast Agent</h3>
+                            <span class="agent-tag">Predictive Intelligence Layer</span>
+                        </div>
+                        <div class="agent-status" id="forecastStatus">
+                            <div class="status-indicator"></div>
+                            <span>Idle</span>
+                        </div>
+                    </div>
+                    
+                    <div class="agent-body">
+                        <div class="agent-inputs">
+                            <div class="input-item"><span class="input-dot"></span>Real-time booking data from TMS</div>
+                            <div class="input-item"><span class="input-dot"></span>Historical cargo patterns</div>
+                            <div class="input-item"><span class="input-dot"></span>Sailing schedules & cutoffs</div>
+                        </div>
+                        
+                        <div class="agent-processing" id="forecastProcessing">
+                            <div class="processing-visual">
+                                <div class="wave-container">
+                                    <div class="wave"></div>
+                                    <div class="wave"></div>
+                                    <div class="wave"></div>
+                                </div>
+                            </div>
+                            <div class="analysis-steps" id="forecastSteps"></div>
+                        </div>
+                        
+                        <div class="agent-output" id="forecastOutput">
+                            <div class="output-grid"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="agent-footer">
+                        <div class="tech-badge">
+                            <span class="aws-icon">☁️</span>
+                            AWS: SageMaker + S3
+                        </div>
+                        <div class="processing-time" id="forecastTime">--</div>
+                    </div>
+                </div>
+
+                <!-- Optimizer Agent -->
+                <div class="agent-card" id="optimizerAgent" data-agent="optimizer">
+                    <div class="agent-glow"></div>
+                    <div class="agent-header">
+                        <div class="agent-icon-wrapper">
+                            <div class="agent-icon optimizer">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="3" width="7" height="7"/>
+                                    <rect x="14" y="3" width="7" height="7"/>
+                                    <rect x="14" y="14" width="7" height="7"/>
+                                    <rect x="3" y="14" width="7" height="7"/>
+                                </svg>
+                            </div>
+                            <div class="icon-pulse"></div>
+                        </div>
+                        <div class="agent-info">
+                            <h3>Consolidation Optimizer</h3>
+                            <span class="agent-tag">3D Bin Packing Engine</span>
+                        </div>
+                        <div class="agent-status" id="optimizerStatus">
+                            <div class="status-indicator"></div>
+                            <span>Idle</span>
+                        </div>
+                    </div>
+                    
+                    <div class="agent-body">
+                        <div class="agent-inputs">
+                            <div class="input-item"><span class="input-dot"></span>Cargo dimensions (L×W×H)</div>
+                            <div class="input-item"><span class="input-dot"></span>Compatibility rules (hazmat, temp)</div>
+                            <div class="input-item"><span class="input-dot"></span>Container specifications</div>
+                        </div>
+                        
+                        <div class="agent-processing" id="optimizerProcessing">
+                            <div class="processing-visual">
+                                <div class="cube-3d">
+                                    <div class="cube-face front"></div>
+                                    <div class="cube-face back"></div>
+                                    <div class="cube-face right"></div>
+                                    <div class="cube-face left"></div>
+                                    <div class="cube-face top"></div>
+                                    <div class="cube-face bottom"></div>
+                                </div>
+                            </div>
+                            <div class="analysis-steps" id="optimizerSteps"></div>
+                        </div>
+                        
+                        <div class="agent-output" id="optimizerOutput">
+                            <div class="output-grid"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="agent-footer">
+                        <div class="tech-badge">
+                            <span class="aws-icon">☁️</span>
+                            AWS: Lambda
+                        </div>
+                        <div class="processing-time" id="optimizerTime">--</div>
+                    </div>
+                </div>
+
+                <!-- Trade-off Agent -->
+                <div class="agent-card" id="tradeoffAgent" data-agent="tradeoff">
+                    <div class="agent-glow"></div>
+                    <div class="agent-header">
+                        <div class="agent-icon-wrapper">
+                            <div class="agent-icon tradeoff">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 3v18M3 12h18M5.5 5.5l13 13M18.5 5.5l-13 13"/>
+                                </svg>
+                            </div>
+                            <div class="icon-pulse"></div>
+                        </div>
+                        <div class="agent-info">
+                            <h3>Cost Trade-Off Analyst</h3>
+                            <span class="agent-tag">Decision Automation Layer</span>
+                        </div>
+                        <div class="agent-status" id="tradeoffStatus">
+                            <div class="status-indicator"></div>
+                            <span>Idle</span>
+                        </div>
+                    </div>
+                    
+                    <div class="agent-body">
+                        <div class="agent-inputs">
+                            <div class="input-item"><span class="input-dot"></span>Utilization scenarios</div>
+                            <div class="input-item"><span class="input-dot"></span>Warehouse holding cost/CBM</div>
+                            <div class="input-item"><span class="input-dot"></span>SLA requirements</div>
+                        </div>
+                        
+                        <div class="agent-processing" id="tradeoffProcessing">
+                            <div class="processing-visual">
+                                <div class="scale-animation">
+                                    <div class="scale-beam"></div>
+                                    <div class="scale-left-pan"></div>
+                                    <div class="scale-right-pan"></div>
+                                    <div class="scale-base"></div>
+                                </div>
+                            </div>
+                            <div class="analysis-steps" id="tradeoffSteps"></div>
+                        </div>
+                        
+                        <div class="agent-output" id="tradeoffOutput">
+                            <div class="output-grid"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="agent-footer">
+                        <div class="tech-badge">
+                            <span class="aws-icon">☁️</span>
+                            AWS: Bedrock + Step Functions
+                        </div>
+                        <div class="processing-time" id="tradeoffTime">--</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section class="results-section" id="resultsSection">
+                <div class="results-header">
+                    <h2>🎯 Final Recommendation</h2>
+                    <div class="recommendation-badge" id="recommendationBadge">
+                        <div class="badge-glow"></div>
+                        <span class="badge-text">Awaiting Analysis</span>
+                    </div>
+                </div>
+
+                <div class="results-grid">
+                    <div class="result-card" data-metric="utilization">
+                        <div class="result-icon">📦</div>
+                        <div class="result-content">
+                            <span class="result-label">Container Utilization</span>
+                            <div class="result-value-wrapper">
+                                <span class="result-value" id="utilizationValue">--</span>
+                                <span class="result-unit">%</span>
+                            </div>
+                            <div class="circular-progress" id="utilizationProgress">
+                                <svg viewBox="0 0 100 100">
+                                    <circle class="progress-bg" cx="50" cy="50" r="45"/>
+                                    <circle class="progress-fill" cx="50" cy="50" r="45" id="utilizationCircle"/>
+                                </svg>
+                                <div class="progress-center">
+                                    <span id="utilizationCenter">--%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="result-card" data-metric="volume">
+                        <div class="result-icon">📐</div>
+                        <div class="result-content">
+                            <span class="result-label">Total Cargo Volume</span>
+                            <div class="result-value-wrapper">
+                                <span class="result-value" id="volumeValue">--</span>
+                                <span class="result-unit">CBM</span>
+                            </div>
+                            <div class="volume-bar">
+                                <div class="volume-fill" id="volumeFill"></div>
+                                <div class="volume-marker" style="left: 85%">
+                                    <span>Target</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="result-card" data-metric="cost">
+                        <div class="result-icon">💰</div>
+                        <div class="result-content">
+                            <span class="result-label">Holding Cost/Day</span>
+                            <div class="result-value-wrapper">
+                                <span class="result-currency">₹</span>
+                                <span class="result-value" id="costValue">--</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="result-card" data-metric="cutoff">
+                        <div class="result-icon">⏰</div>
+                        <div class="result-content">
+                            <span class="result-label">Days to Cutoff</span>
+                            <div class="result-value-wrapper">
+                                <span class="result-value" id="cutoffValue">--</span>
+                                <span class="result-unit">days</span>
+                            </div>
+                            <div class="countdown-bar" id="countdownBar">
+                                <div class="countdown-fill"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="decision-panel" id="decisionPanel">
+                    <div class="decision-rules">
+                        <h4>🔍 Decision Logic Applied</h4>
+                        <div class="rules-grid" id="rulesGrid"></div>
+                    </div>
+                    <div class="decision-summary" id="decisionSummary"></div>
+                </div>
+            </section>
+
+            <!-- Action Button -->
+            <div class="action-section">
+                <button class="run-btn" id="runAnalysis" disabled>
+                    <div class="btn-bg"></div>
+                    <div class="btn-content">
+                        <span class="btn-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <polygon points="5 3 19 12 5 21 5 3"/>
+                            </svg>
+                        </span>
+                        <span class="btn-text">Run Agentic Analysis</span>
+                    </div>
+                    <div class="btn-particles"></div>
+                </button>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Powered by <strong>AWS Bedrock</strong> • <strong>SageMaker</strong> • <strong>Step Functions</strong></p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

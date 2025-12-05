@@ -1,0 +1,11 @@
+Booking_ID,Shipper_Name,Trade_Lane,Volume_CBM,Weight_KG,Length_CM,Width_CM,Height_CM,Hazmat,Temperature_Sensitive,Cargo_Type,Booking_Date,Priority
+BK001,Reliance Industries,IND-USA,3.8,720,180,140,151,No,No,Industrial Equipment,2024-01-20,Express
+BK002,Tata Motors Export,IND-EUR,4.2,1450,200,150,140,No,No,Auto Parts,2024-01-20,Priority
+BK003,Infosys Hardware,IND-USA,2.8,580,160,120,146,No,No,IT Equipment,2024-01-20,Express
+BK004,Mahindra Exports,IND-UK,3.5,980,175,135,148,No,No,Farm Equipment,2024-01-21,Standard
+BK005,Wipro Electronics,IND-EUR,2.4,420,140,110,156,No,No,Electronics,2024-01-21,Express
+BK006,Bajaj Auto Parts,IND-USA,3.2,890,165,125,155,No,No,Two Wheeler Parts,2024-01-21,Priority
+BK007,Godrej Appliances,IND-UK,2.9,650,155,130,144,No,No,Home Appliances,2024-01-22,Standard
+BK008,Asian Paints Export,IND-EUR,1.8,920,120,100,150,No,No,Paint Products,2024-01-22,Express
+BK009,Havells Electrical,IND-USA,1.6,380,110,95,153,No,No,Electrical Goods,2024-01-22,Standard
+BK010,Larsen Engineering,IND-UK,2.3,1100,145,115,138,No,No,Engineering Parts,2024-01-22,Priority

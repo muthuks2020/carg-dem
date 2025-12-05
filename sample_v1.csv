@@ -1,0 +1,11 @@
+Booking_ID,Shipper_Name,Trade_Lane,Volume_CBM,Weight_KG,Length_CM,Width_CM,Height_CM,Hazmat,Temperature_Sensitive,Cargo_Type,Booking_Date,Priority
+BK001,ABC Exports Pvt Ltd,IND-USA,2.5,450,150,100,167,No,No,General Cargo,2024-01-15,Standard
+BK002,XYZ Trading Co,IND-UK,3.2,680,180,120,148,No,No,Machinery Parts,2024-01-15,Express
+BK003,Global Textiles Inc,IND-EUR,4.8,820,200,150,160,No,No,Textiles,2024-01-16,Standard
+BK004,Tech Solutions Ltd,IND-USA,1.8,950,120,100,150,No,Yes,Electronics,2024-01-16,Express
+BK005,Pharma Corp India,IND-UK,2.2,380,140,110,143,Yes,Yes,Pharmaceuticals,2024-01-16,Priority
+BK006,Auto Parts Limited,IND-EUR,3.5,1200,160,130,168,No,No,Auto Components,2024-01-17,Standard
+BK007,Furniture World Exports,IND-USA,5.2,480,220,180,131,No,No,Furniture,2024-01-17,Economy
+BK008,Chemical Industries,IND-UK,1.5,720,100,90,167,Yes,No,Chemicals,2024-01-17,Standard
+BK009,Food Exports India,IND-EUR,2.8,560,170,120,137,No,Yes,Food Products,2024-01-18,Express
+BK010,Steel Corp Limited,IND-USA,1.2,2100,100,80,150,No,No,Steel Products,2024-01-18,Standard
